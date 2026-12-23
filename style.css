@@ -4,3 +4,15 @@ body {
   font-family: Arial, sans-serif;
   padding: 40px;
 }
+.carte {
+  background-color: #161b22;
+  border: 1px solid: #30363d;
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 24px;
+  max-width: 480px;
+}
+.carte h2 {
+  margin-top: 0;
+  color: #a371f7;
+  
